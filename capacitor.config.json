@@ -1,0 +1,9 @@
+{
+  "appId": "com.rekapsetoran.app",
+  "appName": "Rekap Setoran",
+  "webDir": "www",
+  "backgroundColor": "#f3f5f9",
+  "android": {
+    "allowMixedContent": false
+  }
+}
